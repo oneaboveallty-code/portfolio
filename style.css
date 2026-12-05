@@ -1,8 +1,40 @@
-* {
-  color: black;
-}
-* { background-color: rgb(153, 135, 182);
-text-align: center;
-size: 0cm;
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 
+}
+
+
+
+body{
+  font-family: Arial,sans-serif;
+  background: #0f172a;
+  color: white;
+  line-height: 1.7;
+
+}
+
+
+
+header{
+text-align: center;
+padding: 60px 20px;
+background: linear-gradient(135deg,#256eb,#7c3aed);
+
+}
+
+
+main{
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+
+}
+
+
+section{
+  background: #1e293b;
+  padding: 25px;
+  
 }
