@@ -140,4 +140,9 @@ footer{
 .suggestions{
   flex-direction: column;
   width: 100%;
+
+}
+
+.card{ 
+  text-align: center;
 }
