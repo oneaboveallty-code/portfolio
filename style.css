@@ -1,14 +1,143 @@
-h1{
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: tomato;
+  color:white;
+  min-width: 100vh;
+
+ }
+
+ .container {
+  width: 100%;
+  min-width: 100vh;
+  display: flex;
+  flex-direction: column;
+
+ }
+
+
+ header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:22px 40px;
+  background: #151c30;
+  border-bottom: 1px solid #29394c;
+
+ }
+ header h2{
+  background: #647cff;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+ }
+
+ main{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+
+ }
+
+ .welcome{
   text-align: center;
+  margin-bottom: 40px;
+ }
+
+
+ .welcome h1{
+  font-size: 36px;
+  margin-bottom:40px;
+color: #ffffff;
+
+ }
+
+
+ .welcome p{
+color: #aabcda;
+font-size: 16px;
+
+ }
+
+ .suggestions{
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 40px;
+
+ }
+
+ .card{
+  background: #19233b;
+  border: 1px solid #354363;
+  padding: 20px;
+  border-radius: 12px;
+cursor: pointer;
+transition: 0.3s;
 
 }
-img{
-  width: 200px;
-  border: 100px;
- 
+.chat-box{
+  width: 100%;
+  max-width: 650px;
+  display: flex;
+  padding: 10px;
+  background: #32FFAE;
+  border: 1px solid #53658d;
+  border-radius: 15px;
+
+
 }
-body{
+.chat-box input{
+  flex: 1;
+  padding: 14px;
+  border: 14px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 16px;
+  min-width: 0;
+
+}
+
+.chat-box button{
+  background: #34983f;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+
+}
+footer{
   text-align: center;
-  background: azure ;
-  color: purple;
+  padding: 20px;
+  color: #333238;
+  font-size: 13px;
+
+}
+
+@media (max-width:600px) {
+  header {
+    padding: 18px;
+  }
+}
+
+.welcome h1{
+  font-size: 27px;
+}
+
+.suggestions{
+  flex-direction: column;
+  width: 100%;
 }
