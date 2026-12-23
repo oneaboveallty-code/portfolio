@@ -342,3 +342,104 @@ color: #a47aff;
     color: #aaa;
     margin-top: 15px;
 }
+
+
+/* FULL SCREEN NOVA AI */
+
+body {
+    background: #100b1d;
+    color: white;
+    margin: 0;
+    overflow: hidden;
+}
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 260px;
+    height: 100vh;
+    background: #160f25;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.main {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    padding: 20px;
+    border-bottom: 1px solid #302441;
+}
+
+.chat-area {
+    flex: 1;
+    text-align: center;
+    padding: 40px;
+}
+
+.welcome {
+    margin-top: 100px;
+}
+
+.welcome h1 span {
+    color: #a47aff;
+}
+
+.chat-box {
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.chat-box input {
+    flex: 1;
+    padding: 15px;
+    background: #251a3b;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+
+.suggestions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 550px;
+    margin: 40px auto;
+}
+
+.card {
+    background: #1c1430;
+    border: 1px solid #302441;
+    padding: 22px;
+    border-radius: 14px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card h3 {
+    color: #b18cff;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #aaa;
+    font-size: 12px;
+}
+
+.card:hover {
+    background: #302044;
+    border-color: #9565ff;
+    transform: translateY(-5px);
+}
+
+
